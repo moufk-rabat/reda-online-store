@@ -1,0 +1,118 @@
+.filter_bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px 20px;
+  margin-top: 22px;
+  background: var(--bg_color);
+  border: 1px solid var(--border_color);
+  border-radius: 8px;
+}
+
+.filter_bar_left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.filter_title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  font-size: 15px;
+  color: var(--color_heading);
+}
+
+.filter_title svg {
+  color: var(--main_color);
+}
+
+.filter_count {
+  font-size: 13px;
+  color: var(--p_color);
+}
+
+.filter_controls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.filter_item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.filter_item label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color_heading);
+  white-space: nowrap;
+}
+
+.filter_item select {
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid var(--border_color);
+  background: var(--white_color);
+  color: var(--color_heading);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.price_range_item input[type="range"] {
+  width: 120px;
+  accent-color: var(--main_color);
+  cursor: pointer;
+}
+
+.reset_filter_btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 5px;
+  background: var(--main_color);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.reset_filter_btn:hover {
+  opacity: 0.9;
+}
+
+.no_filtered_msg {
+  padding: 40px 0;
+  text-align: center;
+  color: var(--p_color);
+  font-size: 16px;
+}
+
+@media (max-width: 768px) {
+  .filter_bar {
+    padding: 14px;
+  }
+
+  .filter_controls {
+    width: 100%;
+  }
+
+  .filter_item {
+    flex: 1 1 180px;
+    justify-content: space-between;
+  }
+
+  .filter_item select {
+    flex: 1;
+    max-width: 200px;
+  }
+}

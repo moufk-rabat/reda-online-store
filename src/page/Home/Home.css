@@ -1,0 +1,152 @@
+.hero {
+    position: relative;
+    margin-bottom: 80px;
+    padding: 20px;
+}
+
+
+.swiper-slide .content {
+ position: absolute;
+ top: 50%;
+ transform: translateY(-50%);
+ left: 5%;
+}
+
+.swiper-slide .content h4 {
+    text-transform: uppercase;
+    font-size: 1vw;
+    font-style: normal;
+    font-weight: normal;
+    margin-bottom: 0.4vw;
+}
+
+
+.swiper-slide .content h3 {
+
+text-transform: capitalize;
+font-size: 3vw;
+margin-bottom: 30px;
+color:var(--main_color);
+font-weight: bolder;
+line-height: 1.1;
+
+}
+
+
+
+
+
+.swiper-slide .content p {
+
+    font-size: 1.1vw;
+    margin-top: 2.5vw;
+    margin-bottom: 2.5vw;
+
+
+}
+
+
+.hero {
+  position: relative;
+  margin-bottom: 60px;
+  padding: 20px 0;
+}
+
+.hero .swiper-slide {
+  position: relative;
+}
+
+.hero .swiper-slide img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.swiper-slide .content {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  left: 5%;
+  max-width: 55%;
+}
+
+.swiper-slide .content h4 {
+  text-transform: uppercase;
+  font-size: 1vw;
+  font-style: normal;
+  font-weight: normal;
+  margin-bottom: 0.4vw;
+}
+
+.swiper-slide .content h3 {
+  text-transform: capitalize;
+  font-size: 3vw;
+  margin-bottom: 20px;
+  color: var(--main_color);
+  font-weight: bolder;
+  line-height: 1.1;
+}
+
+.swiper-slide .content p {
+  font-size: 1.1vw;
+  margin-top: 1.5vw;
+  margin-bottom: 2vw;
+}
+
+@media (max-width: 992px) {
+  .hero {
+    margin-bottom: 40px;
+  }
+
+  .swiper-slide .content h4 {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+
+  .swiper-slide .content h3 {
+    font-size: 28px;
+    margin-bottom: 12px;
+  }
+
+  .swiper-slide .content p {
+    font-size: 14px;
+    margin: 12px 0 18px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    margin-bottom: 25px;
+    padding: 10px 0;
+  }
+
+  .hero .swiper-slide img {
+    min-height: 210px;
+    object-position: right center;
+  }
+
+  .swiper-slide .content {
+    max-width: 70%;
+  }
+
+  .swiper-slide .content h4 {
+    font-size: 11px;
+  }
+
+  .swiper-slide .content h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .swiper-slide .content p {
+    font-size: 12px;
+    margin: 8px 0 12px;
+  }
+
+  .swiper-slide .content .btn {
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}
