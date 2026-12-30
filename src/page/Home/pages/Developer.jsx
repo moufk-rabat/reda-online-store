@@ -220,7 +220,7 @@ function Developer() {
 
             <div className="dev_hero_actions">
               <a
-                href="/Moufk_Rabat_Junior_Full_Stack_Developer_CV.pdf"
+                href={`${import.meta.env.BASE_URL}Moufk_Rabat_Junior_Full_Stack_Developer_CV.pdf`}
                 download
                 className="dev_btn_primary"
               >
