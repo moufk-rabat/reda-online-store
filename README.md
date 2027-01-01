@@ -72,6 +72,6 @@ npm run build
 
 **Moufk Rabat** — Junior Full-Stack Developer  
 📍 Damascus, Syria  
-📧 Email: [moufkrabat@gmail.com](mailto:moufkrabat@gmail.com)  
-💼 LinkedIn: [linkedin.com/in/moufk-rabat](https://linkedin.com/in/moufk-rabat)  
+📧 Email: [moufkrabatdev@gmail.com](mailto:moufkrabatdev@gmail.com)  
+💼 LinkedIn: [linkedin.com/in/moufk-rabat-dev](https://linkedin.com/in/moufk-rabat-dev)  
 💻 GitHub: [github.com/moufk-rabat](https://github.com/moufk-rabat)

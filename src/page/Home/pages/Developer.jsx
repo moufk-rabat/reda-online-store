@@ -166,7 +166,7 @@ const languages = [
 ];
 
 function Developer() {
-  const email = "moufkrabat@gmail.com";
+  const email = "moufkrabatdev@gmail.com";
 
   const handleCopyEmail = async () => {
     try {
@@ -201,7 +201,7 @@ function Developer() {
                     <FaEnvelope /> {email}
                   </a>
                   <a
-                    href="https://linkedin.com/in/moufk-rabat"
+                    href="https://linkedin.com/in/moufk-rabat-dev"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
